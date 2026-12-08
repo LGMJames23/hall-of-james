@@ -1,1 +1,13 @@
-
+article {
+  color: #1b4d9e;
+  background-color: #5a5b5c;
+  border: 2px solid #1b4d9e;
+  
+}
+header {
+ color: #1b4d9e;
+ background-color: #5a5b5c;
+ border: 5px solid #1b4d9e;
+min-width: 50%;
+  max-width: 100%;
+}
