@@ -1,6 +1,7 @@
 @font-face {
   font-family: "Roboto Flex";
-  src: url('https://assets.codepen.io/2585/RobotoFlex') format('truetype');
+  src: "https://fonts.googleapis.com/css2?family=Crimson+Pro"
+    display=swap
 }
 article {
   color: #1b4d9e;
