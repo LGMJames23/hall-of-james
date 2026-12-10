@@ -5,19 +5,26 @@
   font-weight: 100 1000;
   font-stretch: 25% 151%;
 }
-article {
+.articles {
   display: grid;
-  color: #1b4d9e;
-  background-color: #f5f4e6;
-  border: 2px solid #1b4d9e;
- width: 25%; 
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
 }
+
+.articles article {
+  width: auto;        /* override the current 25% width */
+  aspect-ratio: 1;
+  box-sizing: border-box;
+}
+
 header {
  color: #1b4d9e;
  background-color: #f5f4e6;
  border: 5px solid #1b4d9e;
 min-width: 50%;
   max-width: 100%;
+  gap: 20%;
+  padding: 10%;
 }
 nav{
   display: flex;
