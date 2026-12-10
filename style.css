@@ -19,8 +19,8 @@ min-width: 50%;
   body{
     display: grid;
     place-content: center;
-    gap: 20%
-    padding: 10%
+    gap: 20%;
+    padding: 10%;
     font-family: "Roboto Flex";
   }
   h1{
