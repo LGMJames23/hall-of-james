@@ -1,7 +1,9 @@
 @font-face {
-  font-family: "Roboto Flex";
-  src: "https://fonts.googleapis.com/css2?family=Crimson+Pro"
-    display=swap
+  font-family: "Candal";
+  src: url("https://github.com/google/fonts/blob/main/ofl/candal/Candal.ttf");
+    font-display: swap;
+  font-weight: 100 1000;
+  font-stretch: 25% 151%;
 }
 article {
   color: #1b4d9e;
@@ -22,7 +24,7 @@ min-width: 50%;
     place-content: center;
     gap: 20%;
     padding: 10%;
-    font-family: "Roboto Flex";
+    font-family: "Candal", sans-serif;
   }
   h1{
     text-wrap: balance;
