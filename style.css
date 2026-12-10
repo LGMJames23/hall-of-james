@@ -20,7 +20,8 @@ min-width: 50%;
   max-width: 100%;
 }
 nav{
-place-content: left;
+  display: flex;
+  justify-content: flex-start;
   gap: 10%;
   padding: 10%;
   min-width: 10%;
