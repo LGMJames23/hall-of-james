@@ -9,11 +9,9 @@ if(sB == true){
 settingsBar = false;
   sB=false;
   nav.style.display='none';
-  settings.style.display='none';
-  home.style.display='none';
 } else {
   sB=true;
   settingsBar=true;
-  
+  nav.style.display="flex";
 }
 };
