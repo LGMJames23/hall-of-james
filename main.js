@@ -3,7 +3,7 @@ var settingsBar = true;
 var nav = document.getElementById("nav");
 var settings = document.getElementById("settings_button");
 var home = document.getElementById("home_button");
-nav-toggle.addEventListener('click', toggleNav(settingsBar);
+nav-toggle.addEventListener('click', toggleNav(settingsBar));
 function.toggleNav(settingsBar) {
 if(settingsBar == true){
 settingsBar = false;
