@@ -5,6 +5,11 @@
   font-weight: 100 1000;
   font-stretch: 25% 151%;
 }
+.button{
+  background-color: #f5f4e6;
+ border: 0.5rem solid #1b4d9e;
+gap: 1rem;
+  }
 .hidden{
   display: none;
   }
@@ -23,20 +28,20 @@
 header {
  color: #1b4d9e;
  background-color: #f5f4e6;
- border: 5px solid #1b4d9e;
+ border: 0.5rem solid #1b4d9e;
 min-width: 50%;
   max-width: 100%;
-  gap: 20%;
+  gap: 2rem;
   padding: 10%;
+  place-content: center;
 }
 nav{
   display: flex;
   justify-content: flex-start;
   gap: 10%;
   padding: 10%;
-  min-width: 10%;
-  max-width: 33%;
-  
+  min-width: 5rem;
+  max-width: 50rem;
 }
 @layer demo.support {
   body{
