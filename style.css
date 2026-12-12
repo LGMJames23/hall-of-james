@@ -5,6 +5,9 @@
   font-weight: 100 1000;
   font-stretch: 25% 151%;
 }
+.hidden{
+  display: none;
+  }
 .articles {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
