@@ -10,10 +10,7 @@ button{
  border: 0.5rem solid #1b4d9e;
 gap: 1rem;
   }
-.hidden{
-  display: none;
-  }
-#app-container articles {
+#app-container {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
@@ -29,6 +26,10 @@ gap: 1rem;
   border: 1rem;
   color: #1b4d9e;
  background-color: #f5f4e6;
+}
+
+.hideNav {
+  display: none;
 }
 
 header {
