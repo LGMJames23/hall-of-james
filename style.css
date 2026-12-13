@@ -13,16 +13,20 @@ gap: 1rem;
 .hidden{
   display: none;
   }
-.articles {
+#app-container {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.articles article {
+#app-container article {
   width: auto;        /* override the current 25% width */
   aspect-ratio: 1;
   box-sizing: border-box;
+}
+
+.hideNav {
+  display: none;
 }
 
 header {

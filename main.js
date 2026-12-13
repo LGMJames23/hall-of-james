@@ -2,5 +2,6 @@ var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 navtoggle.addEventListener('click', toggleNav);
 function toggleNav() {
-nav.classList.toggle("hideNav");
+  var isHidden = nav.classList.toggle("hideNav");
+  navtoggle.setAttribute("aria-expanded", String(!isHidden));
 };
