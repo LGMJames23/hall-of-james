@@ -1,3 +1,8 @@
+:root {
+--cream: #f5f4e6;
+  --navy: #1b4d9e;
+  --sidebar-w: 15rem;
+}
 @font-face {
   font-family: "Candal";
   src: url("https://github.com/google/fonts/blob/main/ofl/candal/Candal.ttf");
@@ -19,7 +24,7 @@ gap: 1rem;
 border: 0.5rem solid #1b4d9e;
 padding: 1rem;
 min-width: 21rem;
-max-width: 100%
+max-width: 100%;
 }
 
 #app-container article {
@@ -48,11 +53,14 @@ min-width: 50%;
   padding: 10%;
   place-content: center;
 }
-nav{
+nav,
+#nav {
+  grid-area: sidebar;
   display: flex;
   justify-content: flex-start;
-  gap: 10%;
-  padding: 10%;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
   min-width: 5rem;
   max-width: 50rem;
   background-color: #f5f4e6;
