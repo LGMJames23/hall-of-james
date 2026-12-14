@@ -152,6 +152,7 @@ footer p:last-child {
 
   nav {
     flex-direction: row;
+    flex-wrap: wrap;
   }
 
   #app-container {
