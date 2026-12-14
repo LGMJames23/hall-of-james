@@ -23,6 +23,11 @@ header {
   background-color: #f5f4e6;
   border: 0.5rem solid #1b4d9e;
 }
+.header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
 
 #main-title,
 #desc {
