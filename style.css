@@ -1,90 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Candal&display=swap');
+
 :root {
---cream: #f5f4e6;
-  --navy: #1b4d9e;
-  --sidebar-w: 15rem;
-}
-@font-face {
-  font-family: "Candal";
-  src: url("https://github.com/google/fonts/blob/main/ofl/candal/Candal.ttf");
-    font-display: swap;
-  font-weight: 100 1000;
-  font-stretch: 25% 151%;
-}
-button{
-  background-color: #f5f4e6;
- border: 0.5rem solid #1b4d9e;
-gap: 1rem;
-  }
-#app-container {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  color: #1b4d9e;
- background-color: #f5f4e6;
-border: 0.5rem solid #1b4d9e;
-padding: 1rem;
-min-width: 21rem;
-max-width: 100%;
+  --ink: #1b4d9e;
+  --paper: #f5f4e6;
+  --border: 0.5rem solid #1b4d9e;
 }
 
-#app-container article {
-  min-width: 5rem;        /* override the current 25% width */
-  max-width: auto;
-  aspect-ratio: 1;
+* {
   box-sizing: border-box;
-  gap: 2rem;
-  color: #1b4d9e;
- background-color: #f5f4e6;
-border: 0.5rem solid #1b4d9e;
+}
 
+@layer demo.support {
+  body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 2rem;
+    font-family: "Candal", sans-serif;
+    font-weight: 400;
+    color: var(--ink);
+    background-color: var(--paper);
+
+    /* Layout: Header on top, Sidebar + Main in middle, Footer on bottom */
+    display: grid;
+    grid-template-columns: 14rem 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "nav    main"
+      "footer footer";
+    gap: 1.5rem;
+  }
+
+  /* Expand main across both columns when #nav has .hideNav */
+  body:has(#nav.hideNav) {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "main"
+      "footer";
+  }
+
+  h1, h2, h3, p {
+    margin-top: 0;
+    text-wrap: balance;
+  }
+}
+
+/* Header */
+header {
+  grid-area: header;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: var(--border);
+}
+
+#main-title,
+#desc {
+  margin: 0;
+}
+
+#fill-space {
+  flex: 1; /* Pushes the Menu button to the right */
+}
+
+/* Sidebar Navigation */
+nav {
+  grid-area: nav;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--paper);
+  color: var(--ink);
+  border: var(--border);
 }
 
 .hideNav {
   display: none;
 }
 
-header {
- color: #1b4d9e;
- background-color: #f5f4e6;
- border: 0.5rem solid #1b4d9e;
-min-width: 50%;
-  max-width: 100%;
-  gap: 2rem;
-  padding: 10%;
-  place-content: center;
+/* Buttons */
+button {
+  padding: 0.6rem 1.2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: var(--border);
+  cursor: pointer;
 }
-nav,
-#nav {
-  grid-area: sidebar;
-  display: flex;
-  justify-content: flex-start;
-  flex-direction: column;
-  gap: 0.5rem;
+
+button:hover {
+  background-color: var(--ink);
+  color: var(--paper);
+}
+
+/* Main Content Grid */
+#app-container {
+  grid-area: main;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
   padding: 1rem;
-  min-width: 5rem;
-  max-width: 50rem;
-  background-color: #f5f4e6;
-  color: #1b4d9e;
-  border: 0.5rem solid #1b4d9e;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: var(--border);
+  width: 100%;
 }
-@layer demo.support {
-  body{
-    display: grid;
-    place-content: center;
-    gap: 20%;
-    padding: 10%;
-    font-family: "Candal", sans-serif;
+
+#app-container article {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  min-width: 0;
+  aspect-ratio: 1;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: var(--border);
+}
+
+/* Footer */
+footer {
+  grid-area: footer;
+  padding: 1.5rem;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: var(--border);
+}
+
+footer p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive stacking on smaller screens */
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "footer";
   }
-  h1{
-    text-wrap: balance;
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
   }
-  h2{
-    text-wrap: balance;
+
+  #app-container {
+    grid-template-columns: 1fr;
   }
-  h3{
-    text-wrap: balance;
-  }
-  p{
-    text-wrap: balance;
+
+  #app-container article {
+    aspect-ratio: auto;
   }
 }
