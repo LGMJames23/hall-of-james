@@ -90,6 +90,22 @@ footer {
   background-color: #f5f4e6;
   border: 0.5rem solid #1b4d9e;
 }
+.page-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.content-column {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 48rem) {
+  .page-body {
+    flex-direction: column;
+  }
+}
 
 @media (max-width: 48rem) {
   nav {
