@@ -95,6 +95,36 @@ footer {
   align-items: flex-start;
   gap: 1.25rem;
 }
+.page-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+nav {
+  flex-shrink: 0;
+}
+
+.content-column {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 48rem) {
+  .page-body {
+    flex-direction: column;
+  }
+
+  nav {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  #app-container {
+    flex-direction: column;
+  }
+}
 
 .content-column {
   flex: 1;
