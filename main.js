@@ -6,7 +6,10 @@ navtoggle.addEventListener('click', toggleNav);
 function toggleNav() {
   var isHidden = nav.classList.toggle("hideNav");
   navtoggle.setAttribute("aria-expanded", String(!isHidden));
-};
+}
 function toSettings() {
 window.location.href = "settings.html";
+}
+function toHome() {
+  window.location.href = "index.html";
 }
