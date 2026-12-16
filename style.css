@@ -23,6 +23,30 @@ header {
   background-color: #f5f4e6;
   border: 0.5rem solid #1b4d9e;
 }
+.scrollable-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 150px; 
+  overflow-y: auto;  
+  border-top: 1px solid #e5e7eb;
+}
+
+.scrollable-links li {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.scrollable-links a {
+  display: block;
+  padding: 10px 8px;
+  text-decoration: none;
+  color: #2563eb;
+  transition: background-color 0.15s ease;
+}
+
+.scrollable-links a:hover {
+  background-color: #eff6ff;
+}
 .header-text {
   display: flex;
   flex-direction: column;
