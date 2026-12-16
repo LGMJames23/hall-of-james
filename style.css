@@ -5,7 +5,9 @@
 *::after {
   box-sizing: border-box;
 }
-
+a{
+  flex-wrap: wrap;
+  }
 body {
   margin: 0;
   padding: 1.5rem;
