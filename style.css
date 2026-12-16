@@ -118,6 +118,7 @@ footer {
   display: flex;
   align-items: flex-start;
   gap: 1.25rem;
+  border: 0.5rem solid #1b4d9e;
 }
 
 .content-column {
