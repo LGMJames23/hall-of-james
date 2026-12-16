@@ -125,7 +125,7 @@ footer {
   min-width: 0;
 }
 
-@media (max-width: 48rem) {
+@media (max-width: 100%) {
   .page-body {
     flex-direction: column;
   }
