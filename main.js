@@ -1,6 +1,7 @@
 var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 var settingsbtn = document.getElementById("settingsb");
+var homebtn = document.getElementById("homeb");
 settingsbtn.addEventListener('click', toSettings);
 navtoggle.addEventListener('click', toggleNav);
 function toggleNav() {
