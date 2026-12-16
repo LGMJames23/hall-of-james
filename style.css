@@ -114,9 +114,9 @@ footer {
   background-color: #f5f4e6;
   border: 0.5rem solid #1b4d9e;
 }
-.page-body {
+#page-body {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 1.25rem;
 }
 
