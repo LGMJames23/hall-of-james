@@ -5,8 +5,8 @@
 *::after {
   box-sizing: border-box;
 }
-a{
-  flex-wrap: wrap;
+a {
+  overflow-wrap = anywhere;
   }
 body {
   margin: 0;
