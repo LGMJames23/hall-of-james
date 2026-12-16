@@ -146,6 +146,7 @@ footer {
 @media (max-width: 60rem) {
   .page-body {
     flex-direction: column;
+    flex-wrap: wrap;
   }
 
   nav {
