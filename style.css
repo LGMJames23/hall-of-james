@@ -6,7 +6,7 @@
   box-sizing: border-box;
 }
 a {
-  overflow-wrap = anywhere;
+  overflow-wrap: anywhere;
   }
 body {
   margin: 0;
