@@ -16,7 +16,7 @@ function toggleNav() {
   navtoggle.setAttribute("aria-expanded", String(!isHidden));
 }
 function toSettings() {
-window.location.href = "https://lgmjames23.github,io.hall-of-james/alt-screen/settings.html";
+window.location.href = "https://lgmjames23.github.io.hall-of-james/alt-screen/settings.html";
 }
 function toHome() {
   window.location.href = "https://lgmjames23.github.io/hall-of-james/index.html";
