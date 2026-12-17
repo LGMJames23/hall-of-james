@@ -130,7 +130,7 @@ button:hover {
   }
   .content-column {
     flex-direction: column;
-    gap: 1rem;
+
     padding: 0;
   }
   nav {
