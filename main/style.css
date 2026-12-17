@@ -125,32 +125,31 @@ button:hover {
 }
 
 @media (max-width: 48rem) {
-.settingscolumn {
-  flex-direction: column;
-}
-nav {
-  min-width: 0;
-  min-height: auto;
-  margin: 0;
-}
-.content-column {
-  flex-direction: column;
-  min-width: 0;
-  padding: 0;
-}
-#app-container {
-  min-width: 0;
-  margin: 0;
-}
   body {
+    padding: 0.75rem;
+  }
+  .page-body {
+    padding: 0;
+  }
+  .content-column {
     flex-direction: column;
-    padding: auto;
-    align-items: flex-start;
-}
-#app-container article {
-  flex: 0 0 auto;
-  min-width: 0;
-  margin: 0;
-  overflow: visible;
-}
+    gap: 1rem;
+    padding: 0;
+  }
+  nav {
+    min-width: 0;
+    min-height: auto;
+    margin: 0;
+  }
+  #app-container {
+    min-width: 0;
+    margin: 0;
+    align-items: stretch;
+  }
+  #app-container article {
+    flex: 0 0 auto;
+    min-width: 0;
+    margin: 0;
+    overflow: visible;
+  }
 }
