@@ -38,11 +38,6 @@ header {
 #desc {
   margin: 0;
 }
-main {
-  display: flex;
-  align-items: center;
-  flex-direction: row;
-  align-items: stretch;
 #fill-space {
   flex: 1;
 }
@@ -139,6 +134,8 @@ button:hover {
   border: 0.5rem solid #1b4d9e;
   flex-direction: row;
   min-height: 13rem;
+  align-items: stretch;
+  align-items: center;
 }
 
 #app-container article {
