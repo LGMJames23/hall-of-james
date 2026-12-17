@@ -121,6 +121,7 @@ button:hover {
   min-width: 10rem;
   min-height: 10rem;
   margin: 1rem;
+  overflow: hidden;
 }
 
 @media (max-width: 48rem) {
@@ -135,5 +136,7 @@ button:hover {
     margin: 0rem;
     align-items: center;
   }
+  body {
+    flex-direction: column;
 }
 
