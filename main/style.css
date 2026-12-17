@@ -146,10 +146,5 @@ button:hover {
     margin: 0;
     align-items: stretch;
   }
-  #app-container article {
-    flex: 0 0 auto;
-    min-width: 0;
-    margin: 0;
-    overflow: visible;
-  }
+  
 }
