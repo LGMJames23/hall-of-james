@@ -125,17 +125,23 @@ button:hover {
 }
 
 @media (max-width: 48rem) {
-  nav {
-    flex-direction: column;
-    flex-wrap: wrap;
-    min-height: auto;
-    margin: 0.5rem;
-  }
-  #app-container {
-    flex-direction: column;
-    margin: 0rem;
-    align-items: center;
-  }
+.settingscolumn {
+  flex-direction: column;
+}
+nav {
+  min-width: 0;
+  min-height: auto;
+  margin: 0;
+}
+.content-column {
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+}
+#app-container {
+  min-width: 0;
+  margin: 0;
+}
   body {
     flex-direction: column;
     padding: auto;
