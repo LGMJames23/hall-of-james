@@ -38,7 +38,11 @@ header {
 #desc {
   margin: 0;
 }
-
+main {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  align-items: stretch;
 #fill-space {
   flex: 1;
 }
