@@ -125,9 +125,6 @@ button:hover {
 }
 
 @media (max-width: 48rem) {
-  body {
-    padding: 0.75rem;
-  }
   .page-body {
     padding: 0;
   }
