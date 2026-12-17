@@ -69,6 +69,7 @@ nav {
   padding: 1.25rem;
   background-color: #f5f4e6;
   border: 0.5rem solid #1b4d9e;
+  margin: 1rem;
 }
 
 nav.hideNav,
@@ -106,6 +107,7 @@ nav.hideNav,
   flex-direction: row;
    border: 0.5rem solid #1b4d9e;
   padding: 1rem;
+  min-height: 10rem;
 }
 
 button {
