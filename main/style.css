@@ -138,8 +138,7 @@ button:hover {
   }
   body {
     flex-direction: column;
-    gap: auto;
-    margin: auto;
     padding: auto;
+    align-items: flex-start;
 }
-
+}
