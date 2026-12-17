@@ -19,5 +19,5 @@ function toSettings() {
 window.location.href = "../alt-screen/settings.html";
 }
 function toHome() {
-  window.location.replace("https://lgmjames23.github.io/hall-of-james/index.html");
+  window.location.href = "https://lgmjames23.github.io/hall-of-james/index.html";
 }
