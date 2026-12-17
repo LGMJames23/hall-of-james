@@ -51,6 +51,7 @@ header {
   padding: 1rem;
   border: 0.5rem solid #1b4d9e;
   flex-direction: row;
+  align-items: stretch;
 }
 .settingscolumn {
   display:flex;
