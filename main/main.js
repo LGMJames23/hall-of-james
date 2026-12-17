@@ -19,5 +19,5 @@ function toSettings() {
 window.location.href = "../alt-screen/settings.html";
 }
 function toHome() {
-  window.location.replace ("./index.html");
+  window.location.replace ("/index.html");
 }
