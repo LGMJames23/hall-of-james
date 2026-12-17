@@ -147,4 +147,10 @@ nav {
     padding: auto;
     align-items: flex-start;
 }
+#app-container article {
+  flex: 0 0 auto;
+  min-width: 0;
+  margin: 0;
+  overflow: visible;
+}
 }
