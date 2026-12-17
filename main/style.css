@@ -55,7 +55,9 @@ header {
 
 .settingscolumn {
   gap: 1rem;
-  max-width: 30rem;
+  max-width: 50rem;
+  display: flex;
+  flex-direction: row;
 }
 
 nav {
