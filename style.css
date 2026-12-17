@@ -103,8 +103,10 @@ nav.hideNav,
 }
 
 .content-column {
-  flex: 1;
-  min-width: 0;
+  display: flex;
+  flex-direction: row;
+   border: 0.5rem solid #1b4d9e;
+  padding: 1rem;
 }
 
 button {
