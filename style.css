@@ -50,7 +50,7 @@ header {
   margin-bottom: 1.25rem;
   padding: 1rem;
   border: 0.5rem solid #1b4d9e;
-  flex-direction: row;
+  flex-direction: column;
   align-items: stretch;
 }
 .settingscolumn {
