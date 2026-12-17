@@ -139,7 +139,7 @@ button:hover {
   nav {
     min-width: 0;
     min-height: auto;
-    margin: 0;
+    margin: auto;
     bottom-margin: 1rem;
   }
   #app-container {
