@@ -133,6 +133,7 @@ button:hover {
   background-color: #f5f4e6;
   border: 0.5rem solid #1b4d9e;
   flex-direction: row;
+  min-height: 13rem;
 }
 
 #app-container article {
