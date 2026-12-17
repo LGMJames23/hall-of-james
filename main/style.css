@@ -129,7 +129,7 @@ button:hover {
     flex-direction: column;
     flex-wrap: wrap;
     min-height: auto;
-    margin: 0rem;
+    margin: 0.5rem;
   }
   #app-container {
     flex-direction: column;
@@ -138,5 +138,8 @@ button:hover {
   }
   body {
     flex-direction: column;
+    gap: auto;
+    margin: auto;
+    padding: auto;
 }
 
