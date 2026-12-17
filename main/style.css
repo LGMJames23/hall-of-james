@@ -137,6 +137,7 @@ button:hover {
     min-width: 0;
     min-height: auto;
     margin: 0;
+    bottom-margin: 1rem;
   }
   #app-container {
     min-width: 0;
