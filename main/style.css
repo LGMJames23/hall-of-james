@@ -110,7 +110,6 @@ nav.hideNav,
 .content-column {
   display: flex;
   flex-direction: row;
-   border: 0.5rem solid #1b4d9e;
   padding: 1rem;
   min-height: 10rem;
   align-items: stretch;
