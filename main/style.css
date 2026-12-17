@@ -125,7 +125,7 @@ button:hover {
 
 @media (max-width: 48rem) {
   nav {
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: wrap;
     min-height: auto;
   }
