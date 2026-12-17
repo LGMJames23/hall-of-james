@@ -53,7 +53,7 @@ header {
   align-items: stretch;
 }
 .settingscolumn {
-  display:flex;
+  display: flex;
   max-width: 30rem;
   border: 0.5rem solid #1b4d9e;
 gap: 1rem;
