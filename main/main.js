@@ -16,8 +16,8 @@ function toggleNav() {
   navtoggle.setAttribute("aria-expanded", String(!isHidden));
 }
 function toSettings() {
-window.location.href = "extra/settings.html";
+window.location.href = "alt-screen/settings.html";
 }
 function toHome() {
-  window.location.replace ("./extra/index.html");
+  window.location.replace ("./alt-screen/index.html");
 }
