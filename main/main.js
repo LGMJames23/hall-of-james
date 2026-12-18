@@ -4,7 +4,7 @@ var settingsbtn = document.getElementById("settingsb");
 var homebtn = document.getElementById("homeb");
 var darkbtn = document.getElementById("darkmodeb");
 var darkmode = false;
-const settingspg: "https://lgmjames23.github.io.hall-of-james/alt-screen/settings.html";
+const settingspg: "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
 if(settingsbtn){
 settingsbtn.addEventListener('click', toSettings);
 }
