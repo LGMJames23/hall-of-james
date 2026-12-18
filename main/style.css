@@ -149,7 +149,7 @@ button:hover {
 }
 
 /* Icon Buttons - fixed var() syntax and added sizing */
-#homeb, #settingsb, #nav-toggle, #darkmodebtn, #lightmodebtn {
+#homeb, #settingsb, #nav-toggle, #darkmodebtn, {
   width: 3.5rem;
   height: 3.5rem;
   background-color: transparent;
@@ -162,7 +162,7 @@ button:hover {
 #settingsb { background-image: var(--settings-icon); }
 #nav-toggle { background-image: var(--menuicon); }
 #darkmodebtn { background-image: var(--dmi); }
-#lightmodebtn { background-image: var(--lmi); }
+#darkmodebtn.theme-dark: { background-image: var(--lmi); }
 
 #app-container {
   display: flex;
