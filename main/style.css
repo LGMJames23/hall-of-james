@@ -4,6 +4,11 @@
   --blue: #1b4d9e;
   --cream: #f5f4e6;
   --border: 0.5rem solid var(--blue);
+  --dmi: url('../assets/dark-mode-icon.png');
+  --lmi: url('../assets/lite-mode-icon.png');
+  --menuicon: url('../assets/menu-icon.png');
+  --settings-icon: url('../assets/settings-icon1.png');
+  --home-icon: url('../assets/home-icon.png');
 }
 .theme-dark {
 --cream: #121012;
@@ -127,19 +132,46 @@ button:hover {
   margin: 1rem;
   overflow: hidden;
 }
-#settingsb {
 
+#homeb{
+background-image: var('--home-icon.png');
+background-color: transparent;
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
-#settingsb {
 
+#settingsb {
+background-image: var('--settings-icon.png');
+background-color: transparent;
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
+
 #nav-toggle {
-
+background-image: var('--menuicon.png');
+background-color: transparent;
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
+
 #darkmodebtn{
-
+background-image: var('--dmi');
+background-color: transparent;
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
 
+#lightmodebtn{
+background-image: var('--lmi');
+background-color: transparent;
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+}
 @media (max-width: 48rem) {
   .page-body {
     padding: 0;
