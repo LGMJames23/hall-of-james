@@ -2,22 +2,46 @@ var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 var settingsbtn = document.getElementById("settingsb");
 var homebtn = document.getElementById("homeb");
-if(settingsbtn){
-settingsbtn.addEventListener('click', toSettings);
+var darkbtn = document.getElementById("darkmodebtn");
+var darkmode = false;
+const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
+
+if (settingsbtn) {
+  settingsbtn.addEventListener("click", toSettings);
 }
-if(nav){
-navtoggle.addEventListener('click', toggleNav);
+if (navtoggle) {
+  navtoggle.addEventListener("click", toggleNav);
 }
-if(homeb){
-homebtn.addEventListener('click', toHome);
+if (homebtn) {
+  homebtn.addEventListener("click", toHome);
 }
+if (darkbtn) {
+  darkbtn.addEventListener("click", toggleDM);
+}
+
+function toggleDM() {
+  document.body.classList.toggle("theme-dark");
+  darkmode = !darkmode;
+  var label = document.getElementById("dmbooleanlbl");
+  if (label) {
+    label.textContent = darkmode ? "On" : "Off";
+  }
+}
+
 function toggleNav() {
+  if (!nav) return;
   var isHidden = nav.classList.toggle("hideNav");
   navtoggle.setAttribute("aria-expanded", String(!isHidden));
 }
+
 function toSettings() {
-window.location.href = "https://lgmjames23.github.io.hall-of-james/alt-screen/settings.html";
+  if (window.innerWidth > 768) {
+    window.open(settingspg, "_blank", "noopener,noreferrer");
+  } else {
+    window.location.href = settingspg;
+  }
 }
+
 function toHome() {
   window.location.href = "https://lgmjames23.github.io/hall-of-james/index.html";
 }
