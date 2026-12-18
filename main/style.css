@@ -5,7 +5,10 @@
   --cream: #f5f4e6;
   --border: 0.5rem solid var(--blue);
 }
-
+.theme-dark {
+--cream: #121012;
+  --blue: #86bfbf;
+}
 *, *::before, *::after {
   box-sizing: border-box;
 }
