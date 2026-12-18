@@ -6,6 +6,14 @@ var darkbtn = document.getElementById("darkmodebtn");
 var darkmode = false;
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
 
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("theme-dark");
+  darkmode = true;
+  var label = document.getElementById("dmbooleanlbl");
+  if (label) {
+    label.textContent = "On";
+  }
+}
 if (settingsbtn) {
   settingsbtn.addEventListener("click", toSettings);
 }
@@ -23,6 +31,7 @@ function toggleDM() {
   document.body.classList.toggle("theme-dark");
   darkmode = !darkmode;
   var label = document.getElementById("dmbooleanlbl");
+  localStorage.setItem("theme", darkmode ? "dark" : "light");
   if (label) {
     label.textContent = darkmode ? "On" : "Off";
   }
