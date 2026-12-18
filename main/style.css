@@ -40,7 +40,9 @@ header, .settingscolumn, nav, button, #settings-body, #app-container, #app-conta
   border: var(--border);
   padding: 1rem;
 }
-
+#settings-body {
+align-items: center;
+}
 /* Shared flex-column layouts */
 .header-text, .page-body, nav {
   display: flex;
