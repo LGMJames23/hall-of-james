@@ -20,6 +20,13 @@ if(darkbtn){
 function toggleDM(){
   var darkMode = document.body.classlist.toggle("theme-dark");
 darkmode = !darkmode;
+  var label = document.getElementById("dmbooleanlbl");
+  if(darkmode){
+    label.textContext = "On";       
+  }
+  else { 
+    label.textContext = "Off";
+  }
 }
 function toggleNav() {
   var isHidden = nav.classList.toggle("hideNav");
