@@ -35,7 +35,7 @@ a {
 }
 
 /* Shared box styling */
-header, .settingscolumn, nav, button, #app-container, #app-container article, #bp1container, footer {
+header, .settingscolumn, nav, button, #settings-body, #app-container, #app-container article, #bp1container, footer {
   background: var(--cream);
   border: var(--border);
   padding: 1rem;
@@ -69,7 +69,7 @@ header {
   gap: 1rem;
   max-width: 50rem;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
   justify-content: space-between;
 }
