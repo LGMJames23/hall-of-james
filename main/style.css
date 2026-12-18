@@ -162,7 +162,6 @@ button:hover {
 #settingsb { background-image: var(--settings-icon); }
 #nav-toggle { background-image: var(--menuicon); }
 #darkmodebtn { background-image: var(--dmi); }
-#darkmodebtn.theme-dark: { background-image: var(--lmi); }
 
 #app-container {
   display: flex;
