@@ -10,11 +10,11 @@ if (localStorage.getItem("theme") === "dark") {
   document.body.classList.add("theme-dark");
   darkmode = true;
   if(darkbtn){
-  darkbtn.style.backgroundImage = "../assets/lite-mode-icon.png";
-  var label = document.getElementById("dmbooleanlbl");
+    darkbtn.style.backgroundImage = 'url("../assets/lite-mode-icon.png")';
+    }
+   var label = document.getElementById("dmbooleanlbl");
   if (label) {
     label.textContent = "On";
-  }
   }
 }
 if (settingsbtn) {
