@@ -38,7 +38,6 @@ function toggleDM() {
   if (label) {
     label.textContent = darkmode ? "On" : "Off";
   }
-    location.reload();
 }
 
 function toggleNav() {
