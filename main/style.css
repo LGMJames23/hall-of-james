@@ -42,8 +42,9 @@ header, .settingscolumn, nav, button, #settings-body, #app-container, #app-conta
 }
 #settings-body {
 align-items: center;
+display: flex;
+flex-direction: column;
 }
-/* Shared flex-column layouts */
 .header-text, .page-body, nav {
   display: flex;
   flex-direction: column;
@@ -115,20 +116,25 @@ nav {
   padding: 0;
   max-height: 150px;
   overflow-y: auto;
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid var(--blue);
 }
 
-.scrollable-links li { border-bottom: 1px solid #e5e7eb; }
+.scrollable-links li { 
+  border-bottom: 1px solid var(--blue);
+}
 
 .scrollable-links a {
   display: block;
   padding: 10px 8px;
   text-decoration: none;
-  color: #2563eb;
-  transition: background 0.15s ease;
+  color: var(--blue);
+  transition: background 0.15s ease, color 0.15s ease;
 }
 
-.scrollable-links a:hover { background: #eff6ff; }
+.scrollable-links a:hover {
+  background: var(--blue);
+  color: var(--cream);
+}
 
 .content-column {
   display: flex;
@@ -149,7 +155,7 @@ button:hover {
 }
 
 /* Icon Buttons - fixed var() syntax and added sizing */
-#homeb, #settingsb, #nav-toggle, #darkmodebtn, {
+#homeb, #settingsb, #nav-toggle, #darkmodebtn {
   width: 3.5rem;
   height: 3.5rem;
   background-color: transparent;
