@@ -4,6 +4,7 @@ var settingsbtn = document.getElementById("settingsb");
 var homebtn = document.getElementById("homeb");
 var darkbtn = document.getElementById("darkmodebtn");
 var darkmode = false;
+var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
 
 if (localStorage.getItem("theme") === "dark") {
@@ -48,7 +49,8 @@ function toggleNav() {
 }
 
 function toSettings() {
-  if (window.innerWidth > 768) {
+  if (window.innerWidth > 768 && tb <= 5) {
+    tb++;
     window.open(settingspg, "_blank", "noopener,noreferrer");
   } else {
     window.location.href = settingspg;
