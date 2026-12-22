@@ -1,12 +1,15 @@
+import lottie from "lottie-web";
+const loader = document.getElementById("lottie-loader");
+const lottieEl = document.getElementById("lottie-loader");
+const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
 var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 var settingsbtn = document.getElementById("settingsb");
 var homebtn = document.getElementById("homeb");
 var darkbtn = document.getElementById("darkmodebtn");
+var dismissed = false;
 var darkmode = false;
 var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
-const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
-
 if (localStorage.getItem("theme") === "dark") {
   document.body.classList.add("theme-dark");
   darkmode = true;
@@ -59,4 +62,10 @@ function toSettings() {
 
 function toHome() {
   window.location.href = "https://lgmjames23.github.io/hall-of-james/index.html";
+}
+
+function hideLoader(){
+if(dismissed) return;
+  dismissed = true;
+  
 }
