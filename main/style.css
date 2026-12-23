@@ -106,7 +106,7 @@ header {
 display: flex;
   flex-direction: row;
   gap: 1rem;
-  align-items: flex-start;
+  align-items: stretch;
 }
 #bp1title, #bp1label {
   flex-basis: 100%;
