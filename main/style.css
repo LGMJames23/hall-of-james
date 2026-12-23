@@ -10,9 +10,6 @@
   --settings-icon: url('../assets/settings-icon1.png');
   --home-icon: url('../assets/home-icon.png');
 }
-.loading-screen {
-
-}
 
 .theme-dark {
   --cream: #121012;
@@ -36,7 +33,8 @@ a {
   color: var(--blue);
   overflow-wrap: anywhere;
 }
-#bp1main {
+
+#bp1container {
 display: flex;
   flex-direction: row;
 }
