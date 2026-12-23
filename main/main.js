@@ -1,22 +1,21 @@
 import lottie from "lottie-web";
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
-const loadingScreen = document.querySelectorAll("dotlottie-wc");
+const loadingScreen = document.querySelector("dotlottie-wc");
 var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 var settingsbtn = document.getElementById("settingsb");
 var homebtn = document.getElementById("homeb");
 var darkbtn = document.getElementById("darkmodebtn");
-var dismissed = false;
 var darkmode = false;
 var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
 var loader = true;
-var page = document.querySelectorAll("loading-max");
+var page = document.querySelector("loading-max");
 
 
-if (document.readyState === 'loading') {
-  window.addEventListener('load', hideLoadingScreen);
-} else {
+if (document.readyState === 'complete') {
   hideLoadingScreen();
+} else {
+  window.addEventListener('load', hideLoadingScreen);
 }
 if (localStorage.getItem("theme") === "dark") {
   document.body.classList.add("theme-dark");
@@ -67,6 +66,7 @@ function toggleNav() {
 function toSettings() {
   if (window.innerWidth > 768 && tb <= 5) {
     tb++;
+    sessionStorage.setItem("tabCount", tb);
     window.open(settingspg, "_blank", "noopener,noreferrer");
   } else {
     window.location.href = settingspg;
