@@ -107,7 +107,6 @@ display: flex;
   flex-direction: row;
   gap: 1rem;
   align-items: stretch;
-  height: 
 }
 #bp1title, #bp1label {
   flex-basis: 100%;
@@ -130,7 +129,8 @@ display: flex;
   #bpmain > nav {
     width: 100%;
     flex-direction: column;
-    min-height: auto;
+    height: auto;
+    margin: 0;
   }
 }
 
@@ -138,7 +138,7 @@ nav {
   flex-shrink: 0;
   gap: 0.75rem;
   min-width: auto;
-  min-height: 13rem;
+  min-height: 5rem;
   margin-left: clamp(1rem, 50%, 2rem);
   margin-right: clamp(1rem, 50%, 2rem);
 }
