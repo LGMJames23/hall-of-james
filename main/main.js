@@ -1,4 +1,3 @@
-import lottie from "lottie-web";
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
 const loadingScreen = document.querySelector("dotlottie-wc");
 var navtoggle = document.getElementById("nav-toggle");
