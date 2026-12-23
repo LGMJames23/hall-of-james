@@ -104,7 +104,7 @@ header {
 }
 #bpmain {
 display: flex;
-  flex-direction: grid;
+  flex-direction: row;
 }
 #bp1title, #bp1label {
   flex-basis: 100%;
