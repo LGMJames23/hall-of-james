@@ -21,7 +21,7 @@
 }
 
 body {
-  margin: auto;
+  margin: 0;
   padding: 1.5rem;
   font-family: "Candal", sans-serif;
   color: var(--blue);
@@ -116,7 +116,6 @@ display: flex;
 
 #bpmain > nav {
   width: 12rem;
-  margin: 0;
   flex-shrink: 0;
   gap: 0.75rem;
   height: 100dvh;
