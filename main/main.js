@@ -1,6 +1,6 @@
 import lottie from "lottie-web";
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
-const loadingScreen = document.querySelector("dotlottie-wc");
+const loadingScreen = document.querySelector(".dotlottie-wc");
 var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 var settingsbtn = document.getElementById("settingsb");
@@ -9,7 +9,7 @@ var darkbtn = document.getElementById("darkmodebtn");
 var darkmode = false;
 var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
 var loader = true;
-var page = document.querySelector("loading-max");
+var page = document.querySelector(".loading-max");
 
 
 if (document.readyState === 'complete') {
