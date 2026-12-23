@@ -1,5 +1,6 @@
 import lottie from "lottie-web";
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
+const loadingScreen = document.querySelectorAll("dotlottie-wc");
 var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
 var settingsbtn = document.getElementById("settingsb");
@@ -8,6 +9,15 @@ var darkbtn = document.getElementById("darkmodebtn");
 var dismissed = false;
 var darkmode = false;
 var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
+var loader = true;
+var page = document.querySelectorAll("loading-max");
+
+
+if (document.readyState === 'loading') {
+  window.addEventListener('load', hideLoadingScreen);
+} else {
+  hideLoadingScreen();
+}
 if (localStorage.getItem("theme") === "dark") {
   document.body.classList.add("theme-dark");
   darkmode = true;
@@ -19,18 +29,23 @@ if (localStorage.getItem("theme") === "dark") {
     label.textContent = "On";
   }
 }
+
 if (settingsbtn) {
   settingsbtn.addEventListener("click", toSettings);
 }
+
 if (navtoggle) {
   navtoggle.addEventListener("click", toggleNav);
 }
+
 if (homebtn) {
   homebtn.addEventListener("click", toHome);
 }
+
 if (darkbtn) {
   darkbtn.addEventListener("click", toggleDM);
 }
+
 
 function toggleDM() {
   document.body.classList.toggle("theme-dark");
@@ -62,16 +77,21 @@ function toHome() {
   window.location.href = "https://lgmjames23.github.io/hall-of-james/index.html";
 }
 
-function hideLoader(){
-if(dismissed) return;
-  dismissed = true;
-  
+function hideLoadingScreen() {
+  if (loader) {
+    loader = false;
+    if (page) page.style.display = "";
+    if (loadingScreen) loadingScreen.style.display = "none";
+  }
 }
-function showLoader(){
-lottie.loadAnimation({
-  container: document.getElementById('lottie'),
-  renderer: 'svg',
-  loop: true,
-  autoplay: true,
-  path: 'https://lottie.host/47dfb984-b254-44c1-b548-05c22d804b50/nqa292nz2u.json',
-});
+
+function showLoader() {
+  if (!loader) {
+    loader = true;
+    if (page) page.style.display = "none";
+    if (loadingScreen) {
+      loadingScreen.style.display = "";
+      if (loadingScreen.dotLottie) loadingScreen.dotLottie.resize();
+    }
+  }
+}
