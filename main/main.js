@@ -1,6 +1,4 @@
 import lottie from "lottie-web";
-const loader = document.getElementById("lottie-loader");
-const lottieEl = document.getElementById("lottie-loader");
 const settingspg = "https://lgmjames23.github.io/hall-of-james/alt-screen/settings.html";
 var navtoggle = document.getElementById("nav-toggle");
 var nav = document.getElementById("nav");
@@ -69,3 +67,11 @@ if(dismissed) return;
   dismissed = true;
   
 }
+function showLoader(){
+lottie.loadAnimation({
+  container: document.getElementById('lottie'),
+  renderer: 'svg',
+  loop: true,
+  autoplay: true,
+  path: 'https://lottie.host/47dfb984-b254-44c1-b548-05c22d804b50/nqa292nz2u.json',
+});
