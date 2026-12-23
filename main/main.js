@@ -8,7 +8,7 @@ var darkbtn = document.getElementById("darkmodebtn");
 var darkmode = false;
 var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
 var loader = true;
-var page = document.querySelector(".loading-max");
+var pages = document.querySelectorAll(".loading-max");
 
 showLoader();
 if (document.readyState === 'complete') {
@@ -80,7 +80,7 @@ function hideLoadingScreen() {
   if (loader) {
     setTimeout(() => {
     loader = false;
-    if (page) page.style.display = "";
+    pages.forEach(el => el.style.display = "");
     if (loadingScreen) loadingScreen.style.display = "none";
   }, 500);
 }
@@ -88,7 +88,7 @@ function hideLoadingScreen() {
 
 function showLoader() {
     loader = true;
-    if (page) page.style.display = "none";
+    pages.forEach(el => el.style.display = "none");
     if (loadingScreen) {
       loadingScreen.style.display = "";
       if (loadingScreen.dotLottie) loadingScreen.dotLottie.resize();
