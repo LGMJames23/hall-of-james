@@ -36,7 +36,10 @@ a {
   color: var(--blue);
   overflow-wrap: anywhere;
 }
-
+#bp1main {
+display: flex;
+  flex-direction: row;
+}
 /* Shared box styling */
 header, .settingscolumn, nav, button, #settings-body, #app-container, #app-container article, #bp1container, footer {
   background: var(--cream);
