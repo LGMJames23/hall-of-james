@@ -12,7 +12,7 @@ var page = document.querySelector(".loading-max");
 
 
 if (document.readyState === 'complete') {
-  hideLoadingScreen();
+  setTimeout(hideLoadingScreen, 500);
 } else {
   window.addEventListener('load', hideLoadingScreen);
 }
