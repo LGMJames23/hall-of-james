@@ -36,7 +36,7 @@ a {
 
 #bp1container {
 display: flex;
-  flex-direction: row;
+  flex-direction: column;
 }
 /* Shared box styling */
 header, .settingscolumn, nav, button, #settings-body, #app-container, #app-container article, #bp1container, footer {
@@ -125,7 +125,7 @@ header {
 @media (max-width: 48rem) {
   #bp1container > nav {
     width: 100%;
-    flex-direction: row;
+    flex-direction: column;
     min-height: auto;
   }
 }
