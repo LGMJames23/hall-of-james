@@ -58,7 +58,7 @@ function toggleDM() {
 }
 
 function toggleNav() {
-  if (!nav) return;
+  if (!nav || !navtoggle) return;
   var isHidden = nav.classList.toggle("hideNav");
   navtoggle.setAttribute("aria-expanded", String(!isHidden));
 }
