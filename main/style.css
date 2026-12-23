@@ -105,6 +105,8 @@ header {
 #bpmain {
 display: flex;
   flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
 }
 #bp1title, #bp1label {
   flex-basis: 100%;
@@ -128,7 +130,7 @@ display: flex;
 @media (max-width: 48rem) {
   #bpmain > nav {
     width: 100%;
-    flex-direction: column;
+    flex-direction: row;
     min-height: auto;
   }
 }
