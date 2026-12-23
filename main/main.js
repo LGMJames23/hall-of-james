@@ -83,7 +83,8 @@ function hideLoadingScreen() {
     pages.forEach(el => el.style.display = "");
     if (loadingScreen) {
       loadingScreen.style.display = "none";
-      loadingScreen.style.align-self = "";
+      loadingScreen.style.alignSelf = "";
+      }
   }, 500);
 }
 }
@@ -93,7 +94,7 @@ function showLoader() {
     pages.forEach(el => el.style.display = "none");
     if (loadingScreen) {
       loadingScreen.style.display = "";
-      loadingScreen.style.align-self = "center";
+      loadingScreen.style.alignSelf = "center";
       if (loadingScreen.dotLottie) loadingScreen.dotLottie.resize();
     }
   }
