@@ -10,7 +10,7 @@ var tb =  Number(sessionStorage.getItem("tabCount")) || 0;
 var loader = true;
 var page = document.querySelector(".loading-max");
 
-
+showLoader();
 if (document.readyState === 'complete') {
   setTimeout(hideLoadingScreen, 500);
 } else {
@@ -87,7 +87,6 @@ function hideLoadingScreen() {
 }
 
 function showLoader() {
-  if (!loader) {
     loader = true;
     if (page) page.style.display = "none";
     if (loadingScreen) {
@@ -95,4 +94,5 @@ function showLoader() {
       if (loadingScreen.dotLottie) loadingScreen.dotLottie.resize();
     }
   }
-}
+
+
