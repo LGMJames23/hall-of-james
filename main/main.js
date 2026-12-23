@@ -14,7 +14,7 @@ var page = document.querySelector(".loading-max");
 if (document.readyState === 'complete') {
   setTimeout(hideLoadingScreen, 500);
 } else {
-  window.addEventListener('load', hideLoadingScreen);
+  window.addEventListener('load', () => setTimeout(hideLoadingScreen, 500));
 }
 if (localStorage.getItem("theme") === "dark") {
   document.body.classList.add("theme-dark");
@@ -78,10 +78,12 @@ function toHome() {
 
 function hideLoadingScreen() {
   if (loader) {
+    setTimeout(() => {
     loader = false;
     if (page) page.style.display = "";
     if (loadingScreen) loadingScreen.style.display = "none";
-  }
+  }, 500);
+}
 }
 
 function showLoader() {
