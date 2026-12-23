@@ -33,11 +33,6 @@ a {
   color: var(--blue);
   overflow-wrap: anywhere;
 }
-
-#bp1container {
-display: flex;
-  flex-direction: column;
-}
 /* Shared box styling */
 header, .settingscolumn, nav, button, #settings-body, #app-container, #app-container article, #bp1container, footer {
   background: var(--cream);
@@ -101,6 +96,7 @@ header {
   margin: 0 auto 1.25rem;
   padding: 1.5rem;
   line-height: 1.6;
+  flex-direction: column;
 }
 
 #bpmain {
